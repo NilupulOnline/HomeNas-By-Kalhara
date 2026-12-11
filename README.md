@@ -1,98 +1,125 @@
 🚀 Android Home NAS Server
 
-Turn Your Android Smartphone into a Powerful Personal Cloud Server
+<p align="center">
+  <b>Transform Your Android Smartphone into a Powerful Personal Cloud Server</b>
+</p><p align="center">
+  A smart personal storage, cloud management, and media streaming solution powered by Android.
+</p><p align="center">
+  <img src="https://img.shields.io/badge/Platform-Android-green?style=for-the-badge&logo=android">
+  <img src="https://img.shields.io/badge/Project-Personal%20NAS-blue?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Cloud-Google%20Drive%20%7C%20Dropbox-orange?style=for-the-badge">
+</p>---
 
-Transform your Android smartphone into a personal Network Attached Storage (NAS) server and cloud storage hub. Manage your files, connect cloud accounts, stream media, and organize your digital content through a modern and attractive dashboard.
+📱 Overview
 
-Instead of relying entirely on expensive dedicated hardware, make use of your existing Android device to build your own personal storage ecosystem.
+Android Home NAS Server transforms an Android smartphone into a versatile personal storage and media server.
+
+Manage internal storage, external storage, cloud accounts, media libraries, and downloads through a unified and attractive dashboard.
+
+Turn your unused Android device into your own personal cloud storage hub.
 
 ---
 
 ✨ Features
 
-📁 Storage Management
+📂 Advanced File Management
 
-- Manage internal Android storage.
-- Access and manage external storage.
-- Organize, browse, and transfer files.
-- Unified file management experience.
+- Internal storage management
+- External storage access
+- Unified file browsing
+- Cross-platform file transfers
+- Simplified copy and paste operations
 
 ☁️ Cloud Storage Integration
 
-- Google Drive integration.
-- Dropbox integration.
-- Manage files across local and cloud storage.
-- Centralized access to connected storage services.
+- Google Drive connectivity
+- Dropbox integration
+- Centralized cloud file management
+- Manage supported storage services from one interface
 
-🎬 Personal Media Streaming
+🎬 Personal Media Server
 
-- Netflix-style personal movie streaming experience.
-- Spotify-inspired music streaming interface.
-- Google Photos-inspired image gallery.
-- Organize and access your personal media library.
+- Netflix-inspired movie streaming interface
+- Spotify-inspired music library
+- Google Photos-inspired image gallery
+- Personal media organization and playback
 
 📥 Smart Download Manager
 
-- Download files using direct URLs.
-- Schedule file downloads.
-- Manage download tasks.
-- Download files directly into supported storage locations.
-
-🔄 Cross-Platform File Management
-
-- Simplified file transfers.
-- Copy and paste files between supported storage providers.
-- Manage local and cloud files from one interface.
+- Download files directly from URLs
+- Scheduled downloads
+- Manage download tasks
+- Save files to supported storage destinations
 
 🎨 Modern Dashboard
 
-- Attractive and responsive dashboard.
-- Centralized storage overview.
-- Easy navigation.
-- User-friendly interface.
+- Attractive interface
+- Easy navigation
+- Centralized storage management
+- User-friendly experience
 
 ---
 
+📸 Screenshots
+
+<p align="center">
+  <img src="IMG_20261211_191916.jpg" width="32%">
+  <img src="IMG_20261211_191823.jpg" width="32%">
+  <img src="IMG_20261211_191738.jpg" width="32%">
+</p><p align="center">
+  <img src="IMG_20261211_191713.jpg" width="32%">
+  <img src="IMG_20261211_190518.jpg" width="32%">
+  <img src="IMG_20261211_190540.jpg" width="32%">
+</p><p align="center">
+  <img src="IMG_20261211_190600.jpg" width="32%">
+  <img src="IMG_20261211_190628.jpg" width="32%">
+  <img src="IMG_20261211_190354.jpg" width="32%">
+</p><p align="center">
+  <img src="IMG_20261211_190249.jpg" width="32%">
+</p>---
+
 🎯 Project Vision
 
-The goal of Android Home NAS Server is to make personal cloud storage more accessible by transforming everyday Android devices into versatile storage and media management solutions.
+Our vision is to make personal cloud storage simple, accessible, and affordable by transforming everyday Android smartphones into powerful storage and media management platforms.
 
-It brings local storage, cloud services, file transfers, and media management together into a unified platform.
+One device. Multiple storage services. Your personal digital ecosystem.
 
 ---
 
 🛠️ Technologies
 
-Add the actual technologies used in your implementation here.
+Update this section with the technologies actually used in the project.
 
 - Android
-- Java / Kotlin
-- HTML, CSS, JavaScript (if applicable)
 - Cloud Storage APIs
 - OAuth 2.0
+- Local Storage Management
 
 ---
 
-📌 Use Cases
+🚀 Use Cases
 
-- Build a personal home storage server.
-- Manage files across multiple cloud platforms.
-- Create a personal media library.
-- Stream your own movies and music.
-- Schedule downloads.
-- Repurpose an unused Android smartphone.
+- Personal home storage server
+- Private media streaming platform
+- Centralized cloud file management
+- Scheduled file downloads
+- Repurposing old Android smartphones
 
 ---
 
-🚧 Project Status
+🗺️ Future Roadmap
 
-Actively developing and improving the personal storage and media server experience.
+- Additional cloud storage providers
+- Improved remote access
+- Advanced media management
+- Enhanced download scheduling
+- More storage integrations
 
 ---
 
 🤝 Contributions
 
-Contributions, suggestions, feature requests, and improvements are welcome.
+Contributions, suggestions, bug reports, and feature requests are welcome.
 
 Feel free to open an issue or submit a pull request.
 
@@ -100,8 +127,20 @@ Feel free to open an issue or submit a pull request.
 
 ⭐ Support
 
-If you find this project interesting, consider giving it a ⭐ on GitHub.
+If you like this project, consider giving it a ⭐ on GitHub.
+
+Sharing the project helps others discover new ways to repurpose Android devices.
 
 ---
 
-Your Phone. Your Storage. Your Personal Cloud.
+👨‍💻 Developer
+
+Nilupul Kalhara
+
+GitHub: "@NilupulOnline" (https://github.com/NilupulOnline)
+
+---
+
+<p align="center">
+  <b>📱 Your Phone. Your Storage. Your Personal Cloud.</b>
+</p>
